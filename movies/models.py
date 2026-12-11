@@ -41,7 +41,7 @@ class Review(models.Model):
     # Attribute to store movie review as text
     review = models.TextField(max_length=100000)
     # Attribute to store user movie rating as int
-    rating = models.PositiveIntegerField( models.PositiveIntegerField(validators=[MaxValueValidator(10), MinValueValidator(1)]))
+    rating = models.PositiveIntegerField(validators=[MaxValueValidator(10), MinValueValidator(1)])
 
     # If print review, will print user that created revuew
     def __str__(self):
